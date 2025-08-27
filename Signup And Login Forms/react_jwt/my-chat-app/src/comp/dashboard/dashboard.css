@@ -1,0 +1,65 @@
+ *{padding: 0;
+        margin: 0;}
+        .card-container {
+            background-color: rgb(209, 224, 238);
+            padding: 10px;
+            height: 79vh;
+            width: 50vh;
+            margin: 30px;
+            border-radius: 8px;
+            border-color: black;
+            border: 2px solid black;
+            
+         
+        }
+
+        .image {
+            
+            height: 32vh;
+            width: 50vh;
+            border-radius: 7px;
+        }
+        .div{
+         
+            padding-bottom: 20px;
+            padding-top: 10px;
+            padding-left: 2px;
+        }
+        .div1{
+            background-color: whitesmoke;
+            padding: 5px;
+            margin: 3px;
+            
+        
+            border-radius: 8px;
+            border-color: aqua;
+        }
+        .heading{
+            padding-bottom: 12px;
+            font-size: 14px;
+        }
+        .button {
+  background-color: skyblue;   
+  
+  color: rgb(74, 99, 128);         
+  padding: 5px 10px;  
+  margin: 30px 101px;
+  border-radius: 9px;          
+  display: inline-block;       
+  font-size: 16px;             
+  cursor: pointer;
+}
+.card{
+    display: flex;
+    
+}
+button {
+  background-color: skyblue;   /* Keep your blue background */
+  border: 2px solid black;     /* Border around text */
+  color: black;                /* Text color */
+  padding: 5px 10px;           /* Space inside border */
+  border-radius: 6px;          /* Optional rounded corners */
+  display: inline-block;       /* So it hugs the text */
+  font-size: 16px;             
+  cursor: pointer;
+}
